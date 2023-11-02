@@ -1,11 +1,5 @@
-﻿using DYXAccSystem.Common;
-using MuTian.Sky.Common;
-using System;
-using System.Collections.Generic;
+﻿using MuTian.Sky.Common;
 using System.Data;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace DYXAccSystem.Common.Extensions
 {

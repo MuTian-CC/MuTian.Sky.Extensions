@@ -1,15 +1,9 @@
 ﻿using MuTian.Sky.Extensions.Enums;
-using System;
-using System.Collections.Generic;
-using System.Linq;
 using System.Linq.Expressions;
 using System.Reflection;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace MuTian.Sky.Extensions
 {
-    //nuget delete MuTian.Sky.Common 1.0.0 -s https://api.nuget.org/v3/index.json -k oy2ionrc7sg6ird2eyrqhx5qhtcmdrdeddrwv3czblbumu
     public static class LambdaExtension
     {
         public static Expression<Func<TModel, Dictionary<object, QueryOrderBy>>>? GetOrderByExpression<TModel>(this Dictionary<string, QueryOrderBy> dic)
