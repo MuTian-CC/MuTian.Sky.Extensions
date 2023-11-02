@@ -3,7 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.7.34024.191
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.Extensions", "MuTian.Sky.Extensions.csproj", "{1C3624E1-4164-4146-AE25-763F45D40BBB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.Extensions.API.Test", "MuTian.Sky.Extensions.API.Test\MuTian.Sky.Extensions.API.Test.csproj", "{06E9FC19-536C-4A99-88B2-FB2069025258}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.Extensions.Test", "MuTian.Sky.Extensions.Test\MuTian.Sky.Extensions.Test.csproj", "{78C73356-4DD8-4F91-9D9B-5484EB4CCAB1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.Extensions", "MuTian.Sky.Extensions\MuTian.Sky.Extensions.csproj", "{1278D971-2FE6-4BC0-9BF1-2A8A58CF31F5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +15,18 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{1C3624E1-4164-4146-AE25-763F45D40BBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1C3624E1-4164-4146-AE25-763F45D40BBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1C3624E1-4164-4146-AE25-763F45D40BBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1C3624E1-4164-4146-AE25-763F45D40BBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06E9FC19-536C-4A99-88B2-FB2069025258}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06E9FC19-536C-4A99-88B2-FB2069025258}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06E9FC19-536C-4A99-88B2-FB2069025258}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06E9FC19-536C-4A99-88B2-FB2069025258}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78C73356-4DD8-4F91-9D9B-5484EB4CCAB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78C73356-4DD8-4F91-9D9B-5484EB4CCAB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78C73356-4DD8-4F91-9D9B-5484EB4CCAB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78C73356-4DD8-4F91-9D9B-5484EB4CCAB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1278D971-2FE6-4BC0-9BF1-2A8A58CF31F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1278D971-2FE6-4BC0-9BF1-2A8A58CF31F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1278D971-2FE6-4BC0-9BF1-2A8A58CF31F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1278D971-2FE6-4BC0-9BF1-2A8A58CF31F5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
